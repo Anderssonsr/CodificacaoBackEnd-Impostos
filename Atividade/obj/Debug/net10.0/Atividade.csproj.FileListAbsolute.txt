@@ -1,0 +1,14 @@
+D:\Andersson\Desktop\Codificação Back End\Atividade\bin\Debug\net10.0\Atividade.exe
+D:\Andersson\Desktop\Codificação Back End\Atividade\bin\Debug\net10.0\Atividade.deps.json
+D:\Andersson\Desktop\Codificação Back End\Atividade\bin\Debug\net10.0\Atividade.runtimeconfig.json
+D:\Andersson\Desktop\Codificação Back End\Atividade\bin\Debug\net10.0\Atividade.dll
+D:\Andersson\Desktop\Codificação Back End\Atividade\bin\Debug\net10.0\Atividade.pdb
+D:\Andersson\Desktop\Codificação Back End\Atividade\obj\Debug\net10.0\Atividade.GeneratedMSBuildEditorConfig.editorconfig
+D:\Andersson\Desktop\Codificação Back End\Atividade\obj\Debug\net10.0\Atividade.AssemblyInfoInputs.cache
+D:\Andersson\Desktop\Codificação Back End\Atividade\obj\Debug\net10.0\Atividade.AssemblyInfo.cs
+D:\Andersson\Desktop\Codificação Back End\Atividade\obj\Debug\net10.0\Atividade.csproj.CoreCompileInputs.cache
+D:\Andersson\Desktop\Codificação Back End\Atividade\obj\Debug\net10.0\Atividade.dll
+D:\Andersson\Desktop\Codificação Back End\Atividade\obj\Debug\net10.0\refint\Atividade.dll
+D:\Andersson\Desktop\Codificação Back End\Atividade\obj\Debug\net10.0\Atividade.pdb
+D:\Andersson\Desktop\Codificação Back End\Atividade\obj\Debug\net10.0\Atividade.genruntimeconfig.cache
+D:\Andersson\Desktop\Codificação Back End\Atividade\obj\Debug\net10.0\ref\Atividade.dll
